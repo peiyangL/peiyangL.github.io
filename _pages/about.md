@@ -16,6 +16,10 @@ Email: peiyangli.20[at]gmail[dot]com
 
 # News
 
+- We released NARA-Bench, expanding the simulated environments supported by AgentCanary and introducing executable safety tasks to evaluate non-adversarial risks arising from agents' own failures under benign user intent.
+- We released AgentCanary-MAS, extending AgentCanary's end-to-end evaluation in simulated environments to multi-agent systems and evaluating how protocol risks propagate across agents to affect task outcomes.
+- One paper was accepted by EMNLP 2026!
+- One paper was accepted by ACM CCS 2026!
 - We released [AgentCanary](https://github.com/antgroup/Agent3Sigma-Canary), a security evaluation framework for autonomous AI agents. See the [technical report](https://arxiv.org/abs/2606.10484).
 - One paper was accepted by NDSS 2026!
 - One paper was accepted by ACM CCS 2025!
@@ -23,7 +27,11 @@ Email: peiyangli.20[at]gmail[dot]com
 
 # Publications & Preprints
 
+- Xiuming Liu, Le Gai, Zhiyuan Chang, **<u>Peiyang Li</u>**, Bin Zhu, Shuo Wang, Chao Feng. Agent-Canary-Mas: End-to-End Evaluation of Protocol Risk in Long-Horizon Multi-Agent Systems. *ArXiv preprint, 2026.* [arXiv:2610.15529](https://arxiv.org/abs/2610.15529)
+- Jiajun Ruan, **<u>Peiyang Li</u>**, Yukun Chen, Fengting Li, Chao Feng. Beyond Handcrafted Security: Towards Self-Evolving Defense for LLM Agents. *ArXiv preprint, 2026.* [arXiv:2608.12977](https://arxiv.org/abs/2608.12977)
 - **<u>Peiyang Li</u>**, Songping Wang, Yi Huang, Yanhua Shi, Chenhao Zhang, Qi Li, Yueming Lyu, Caifeng Shan, Fengting Li, Chao Feng, Chuanqun Zhu, Liang Chen. AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments. *ArXiv preprint, 2026.* [arXiv:2606.10484](https://arxiv.org/abs/2606.10484)
+- Shaoshen Chen, **<u>Peiyang Li</u>**, Jiaming Mu, Guixiong Chen, Fengting Li, Chao Feng. ASP: Adaptive Semantic Preservation for Context Compression. *EMNLP, 2026.*
+- Fukun Mei, **<u>Peiyang Li</u>**, Miao Chen, Beijie Hou, Ke Xu, Qi Li. Uncovering Hidden Attack Surfaces in Web Applications via Semantic-Aware LLM-Based Black-Box Scanning. *ACM CCS 2026.*
 - **<u>Peiyang Li</u>**, Fukun Mei, Ye Wang, Zhuotao Liu, Ke Xu, Chao Shen, Qian Wang, Qi Li. Achieving Interpretable DL-based Web Attack Detection through Malicious Payload Localization. *In Proceedings of the NDSS, 2026.*
 - Yuqi Qing, Qilei Yin, Xinhao Deng, Xiaoli Zhang, <u>**Peiyang Li**</u>, Zhuotao Liu, Kun Sun, Ke Xu, Qi Li. Training Robust Classifiers for Classifying Encrypted Traffic under Dynamic Network Conditions. *In Proceedings of the ACM CCS, 2025.*
 - **<u>Peiyang Li</u>**, Ye Wang, Qi Li, Zhuotao Liu, Ke Xu, Ju Ren, Zhiying Liu and Ruilin Lin. Learning from Limited Heterogeneous Training Data: MetaLearning for Unsupervised Zero-Day Web Attack Detection across Web Domains. *In Proceedings of the ACM CCS, 2023.*
