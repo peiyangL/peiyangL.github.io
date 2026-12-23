@@ -1,0 +1,14 @@
+_pages/about.md
+  h_e8cdc20366237c 19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "22fe89d8b2a8d7184804ef42344d66d3a2b14746",
+  "prompts": {},
+  "humans": {
+    "h_e8cdc20366237c": {
+      "author": "沛扬 <lpy498635@antgroup.com>"
+    }
+  }
+}
