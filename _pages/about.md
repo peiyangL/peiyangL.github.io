@@ -16,8 +16,8 @@ Email: peiyangli.20[at]gmail[dot]com
 
 # News
 
-- We released NARA-Bench, expanding the simulated environments supported by AgentCanary and introducing executable safety tasks to evaluate non-adversarial risks arising from agents' own failures under benign user intent. [Update: Accepted by ICLR 2027]
-- We released AgentCanary-MAS, extending AgentCanary's end-to-end evaluation in simulated environments to multi-agent systems and evaluating how protocol risks propagate across agents to affect task outcomes. [Update: Accepted by USENIX Security 2027]
+- We released NARA-Bench, expanding the simulated environments of AgentCanary and introducing executable safety tasks to evaluate non-adversarial risks arising from agents' own failures under benign user intent. [Update: Accepted by ICLR 2027]
+- We released AgentCanary-MAS, extending Agent's end-to-end evaluation to multi-agent systems and evaluating how protocol risks propagate across agents to affect task outcomes. [Update: Accepted by USENIX Security 2027]
 - One paper was accepted by EMNLP 2026!
 - One paper was accepted by ACM CCS 2026!
 - We released [AgentCanary](https://github.com/antgroup/Agent3Sigma-Canary), a security evaluation framework for autonomous AI agents. See the [technical report](https://arxiv.org/abs/2606.10484).
