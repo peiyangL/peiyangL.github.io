@@ -27,6 +27,7 @@ Email: peiyangli.20[at]gmail[dot]com
 
 # Publications & Preprints
 
+- Yukun Chen, Jiayuan Li, Yige Liu, Sheng Hang, Chao Feng, **<u>Peiyang Li</u>**, Fengting Li, Yiming Li, Zhan Qin, Kui Ren. From Security to Safety: Towards Non-Adversarial Risks of AI Agents. *ICLR, 2027.* [arXiv:2612.40619](https://arxiv.org/abs/2612.40619)
 - Xiuming Liu, Le Gai, Zhiyuan Chang, **<u>Peiyang Li</u>**, Bin Zhu, Shuo Wang, Chao Feng. Agent-Canary-Mas: End-to-End Evaluation of Protocol Risk in Long-Horizon Multi-Agent Systems. *ArXiv preprint, 2026.* [arXiv:2610.15529](https://arxiv.org/abs/2610.15529)
 - Jiajun Ruan, **<u>Peiyang Li</u>**, Yukun Chen, Fengting Li, Chao Feng. Beyond Handcrafted Security: Towards Self-Evolving Defense for LLM Agents. *ArXiv preprint, 2026.* [arXiv:2608.12977](https://arxiv.org/abs/2608.12977)
 - **<u>Peiyang Li</u>**, Songping Wang, Yi Huang, Yanhua Shi, Chenhao Zhang, Qi Li, Yueming Lyu, Caifeng Shan, Fengting Li, Chao Feng, Chuanqun Zhu, Liang Chen. AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments. *ArXiv preprint, 2026.* [arXiv:2606.10484](https://arxiv.org/abs/2606.10484)
