@@ -1,0 +1,22 @@
+_pages/about.md
+  s_2fa5f286926d47::t_96225749fd713f 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d6c774e3e646305f6642278903a7941c0b8b5791",
+  "prompts": {},
+  "sessions": {
+    "s_2fa5f286926d47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a218-6ae7-7cc0-aff0-e402a53e16bb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "沛扬 <lpy498635@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_96225749fd713f": 5
+  }
+}
